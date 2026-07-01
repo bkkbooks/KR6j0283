@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0283/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0283/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 七俱胝佛母所說准提陀羅尼經
+  identifiers:
+    krp: KR6j0283
+    cbeta: T20n1076
+    cbeta_old_id: T20n1076
+    authorityid: CA0002516
+    json_key: T1076
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1076.xml
+    old_id: T20n1076
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0283_000-T.yaml, hash: 'sha256:e0c61a060ff135d3cc5003b29d270d415de3fe5ae33863fad5325358e5420b25'}
+  - {seq: 1, filename: KR6j0283_001-T.yaml, hash: 'sha256:de2335adc3e73145adaa7abbbbe72ea7789d5c5f65b2d405d74d49a6ff171699'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0283_000-T.markers.yaml, hash: 'sha256:7eb3f01f159c3895d3d7a0840a655b801ee9305a9b16e116ad32798cb3695928'}
+  - {seq: 1, role: markers, filename: assets/KR6j0283_001-T.markers.yaml, hash: 'sha256:a76845d818d88866cec26bfe726feeea073fc0a454926b3d7e10f16b37676055'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0283_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7531
+  label: 七俱胝佛母所說准提陀羅尼經
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0283_T_001-mulu-1
+    span:
+    - body
+    - 2093
+    - 2093
+  label: 七俱胝准提陀羅尼念誦儀軌
+  type: mulu
+  level: 1
+hash: sha256:70f2f13a5918026ddafbe085e0237e974f58e7f036df8081adee286456225c2b
