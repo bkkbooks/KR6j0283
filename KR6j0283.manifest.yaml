@@ -40,9 +40,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0283_000.yaml, hash: 'sha256:e0c61a060ff135d3cc5003b29d270d415de3fe5ae33863fad5325358e5420b25'}
-  - {seq: 1, filename: KR6j0283_001.yaml, hash: 'sha256:282b56f61ebe15af45254b4eb702fe06a868b1597fe4729beaa5f7c615ccb0b7'}
+  - {seq: 1, filename: KR6j0283_001.yaml, hash: 'sha256:de2335adc3e73145adaa7abbbbe72ea7789d5c5f65b2d405d74d49a6ff171699'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0283_001.markers.yaml, hash: 'sha256:cf8ffc1aacb89e9015fd6c7e9b1ead05547873ee327a0d691d3719aabcea6642'}
+  - {seq: 0, role: markers, filename: assets/KR6j0283_000.markers.yaml, hash: 'sha256:928fa1e39f658d3b49a1490223fff83f50569a7dd61567177f69a6aed426740b'}
+  - {seq: 1, role: markers, filename: assets/KR6j0283_001.markers.yaml, hash: 'sha256:9a3be204765f5bcbeace26a859db84274ec303c2a85bb29dbe2a0b62e5fcd98c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -64,7 +65,4 @@ table_of_contents:
   label: 七俱胝准提陀羅尼念誦儀軌
   type: mulu
   level: 1
-hash: sha256:2b6dc914aaa04e038575a07129aff9b0dc973948f26e07f3d03265d947372e54
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6214c50aae59c5e7d37e0c1ac678ab2dbeff588cfe60cbc0eb511b3c8a97c377
