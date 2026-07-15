@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0283/v1
 canonical_location: https://kanripo.org/bkk/KR6j0283/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 七俱胝佛母所說准提陀羅尼經
   identifiers:
@@ -40,10 +40,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0283_000.yaml, hash: 'sha256:e0c61a060ff135d3cc5003b29d270d415de3fe5ae33863fad5325358e5420b25'}
-  - {seq: 1, filename: KR6j0283_001.yaml, hash: 'sha256:de2335adc3e73145adaa7abbbbe72ea7789d5c5f65b2d405d74d49a6ff171699'}
+  - {seq: 1, filename: KR6j0283_001.yaml, hash: 'sha256:54de31fcd30fde70580cfec07bd9b734a7b63bc9167722060a6610b165aca611'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0283_000.markers.yaml, hash: 'sha256:928fa1e39f658d3b49a1490223fff83f50569a7dd61567177f69a6aed426740b'}
-  - {seq: 1, role: markers, filename: assets/KR6j0283_001.markers.yaml, hash: 'sha256:9a3be204765f5bcbeace26a859db84274ec303c2a85bb29dbe2a0b62e5fcd98c'}
+  - {seq: 1, role: markers, filename: assets/KR6j0283_001.markers.yaml, hash: 'sha256:9566fafa6b6123f4d81b5f62032ebda913f69f64dcf1744c0c2c4c7086d9a768'}
 table_of_contents:
 - ref:
     seq: 1
@@ -65,4 +65,7 @@ table_of_contents:
   label: 七俱胝准提陀羅尼念誦儀軌
   type: mulu
   level: 1
-hash: sha256:6214c50aae59c5e7d37e0c1ac678ab2dbeff588cfe60cbc0eb511b3c8a97c377
+hash: sha256:ba555fdccf7c9d5938059627143b7d3a4bf04bc2841c33b5ca6b8ad8e5542b5d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
